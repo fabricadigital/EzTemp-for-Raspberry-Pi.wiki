@@ -24,5 +24,5 @@ We're open-hardware fans. EzTemp is open-hardware and all sources are on GitHub.
 
 # Get one!
 
-You can [get an EzTemp on Tindie](http://fabricadigital.org/productos/eztemp-sensor-de-temperatura-y-humedad-para-raspberry-pi/).
+You can [get an EzTemp here](http://fabricadigital.org/productos/eztemp-sensor-de-temperatura-y-humedad-para-raspberry-pi/).
 
