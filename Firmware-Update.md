@@ -2,7 +2,7 @@ You can update the firmware of the EzTemp from your Raspberry Pi.
 
 To do that, you will need:
 
-* A Raspberry Pi, of course.
+* A Raspberry Pi with internet connection.
 * The EzTemp, obviously.
 * Female wires to connect the EzTemp to the Pi.
 * A jumper to short-circuit pins (or an extra F-F wire).
